@@ -1,9 +1,8 @@
 // Live audit widget: runs Google PageSpeed Insights (mobile) from the visitor's browser.
 (function () {
-  // TODO: add a free Google Cloud API key (PageSpeed Insights API enabled), restricted to
-  // HTTP referrers https://connermarketing.com/*. Without one, Google's shared quota often returns 429
-  // and visitors see the fallback message.
-  var PSI_KEY = '';
+  // Referrer-restricted Google API key (PageSpeed Insights only). Safe to ship in the page.
+  // If checks start failing with 429, the daily quota is used up; see Google Cloud console.
+  var PSI_KEY = 'AIzaSyDRkv3pwau0vSWo38a3N5Vw6YSHzSMHywE';
   var root = document.getElementById('audit-widget');
   if (!root) return;
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
