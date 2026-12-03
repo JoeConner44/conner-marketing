@@ -314,3 +314,11 @@ footer { background: var(--brand-deep); color: var(--white); padding: 4.5rem 4re
 .aw-note { font-size: 0.85rem; margin-bottom: 1.25rem; }
 @media (max-width: 1024px) { .aw-wrap { grid-template-columns: 1fr; gap: 2.5rem; } }
 @media (max-width: 480px) { .aw-row { flex-direction: column; } .aw { padding: 1.4rem; } }
+
+/* RESULTS STRIP */
+.results { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; margin-top: 3rem; }
+.results li { border-top: 3px solid var(--accent); padding-top: 1.25rem; }
+.results strong { display: block; font-family: 'Playfair Display', serif; font-size: clamp(1.5rem, 2.2vw, 2rem); line-height: 1.15; color: var(--white); margin-bottom: 0.75rem; font-weight: 700; }
+.results span { color: var(--on-dark); font-size: 0.95rem; display: block; }
+@media (max-width: 1024px) { .results { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .results { grid-template-columns: 1fr; } }
