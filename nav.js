@@ -4,7 +4,7 @@
   var EMAIL = 'info@connermarketing.com';
   var ADDRESS = '52 Charlotte Circle<br>Statham, GA 30666';
   var HOURS = 'Mon to Fri, 8am to 5pm'; // TODO: confirm hours
-  var GTM_ID = 'GTM-XXXXXXX'; // TODO: replace with the real GTM container ID
+  var GTM_ID = 'GTM-NTKLRBHL';
 
   var p = window.location.pathname.replace(/\/$/, '');
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
