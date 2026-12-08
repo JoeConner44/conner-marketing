@@ -86,7 +86,7 @@
   document.body.insertAdjacentHTML('beforeend',
     '<footer><div class="footer-grid">' +
       '<div class="footer-brand"><div class="footer-logo">Conner Marketing Solutions</div>' +
-        '<p>Websites, social media, ad management and custom sales software for Georgia service businesses.</p>' +
+        '<p>Websites, social media, ad management and custom sales software for Georgia businesses.</p>' +
         '<address>' + ADDRESS + '<br><a href="' + PHONE_HREF + '">' + PHONE + '</a><br><a href="mailto:' + EMAIL + '">' + EMAIL + '</a><br>' + HOURS + '</address></div>' +
       '<div class="footer-col"><h4>Services</h4><ul>' +
         svc.map(function (s) { return '<li><a href="' + s[0] + '">' + s[1] + '</a></li>'; }).join('') +
