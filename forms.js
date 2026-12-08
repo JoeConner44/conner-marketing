@@ -55,7 +55,7 @@
       setTimeout(function () {
         btn.textContent = 'Sent';
         msg.style.display = 'block'; msg.style.color = '#0f6b3a';
-        msg.textContent = kind === 'audit' ? 'Got it. We will send your audit within 24 hours.' : 'Thanks. We will call you within one business day.';
+        msg.textContent = kind === 'audit' ? 'Got it. We will be in touch to set up your consultation.' : 'Thanks. We will call you within one business day.';
         form.reset();
       }, 1200);
     });

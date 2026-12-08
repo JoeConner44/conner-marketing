@@ -44,7 +44,7 @@
     var lcp = a['largest-contentful-paint'] && a['largest-contentful-paint'].displayValue;
     var lcpOk = a['largest-contentful-paint'] && a['largest-contentful-paint'].score >= 0.9;
     var worst = Math.min(perf, seo, acc);
-    var verdict = worst >= 90 ? 'Your site’s basics are in good shape. The full audit looks at Google rankings, your Business Profile and your competitors.'
+    var verdict = worst >= 90 ? 'Your site’s basics are in good shape. A free consultation looks at Google rankings, your Business Profile and your competitors.'
       : perf < 50 ? 'Your site is slow on phones. That costs you calls and hurts your Google rankings.'
       : 'There is room to improve. Most of these fixes are quick.';
     out.innerHTML = '<div class="aw-host">Mobile results for <strong>' + esc(site.replace(/^https?:\/\//, '')) + '</strong></div>' +
@@ -57,8 +57,8 @@
         (a['document-title'] ? check(a['document-title'].score === 1, 'Has a page title for search results') : '') +
         (a['meta-description'] ? check(a['meta-description'].score === 1, 'Has a search description') : '') +
       '</ul><p class="aw-verdict">' + verdict + '</p>' +
-      '<p class="aw-note">Not checked here: your Google Business Profile, map pack ranking and competitors. The free audit covers those.</p>' +
-      '<a class="btn" href="/free-audit/?site=' + encodeURIComponent(site) + '" data-track="audit_widget_cta">Get the full audit</a>';
+      '<p class="aw-note">Not checked here: your Google Business Profile, map pack ranking and competitors. A free consultation covers those.</p>' +
+      '<a class="btn" href="/free-audit/?site=' + encodeURIComponent(site) + '" data-track="audit_widget_cta">Book a free consultation</a>';
     out.hidden = false;
     if (window.cmsTrack) window.cmsTrack('audit_widget_result', { speed: perf, seo: seo, accessibility: acc });
     animate();
@@ -75,7 +75,7 @@
   }
 
   function fail(site, msg) {
-    out.innerHTML = '<p class="aw-verdict">' + msg + '</p><a class="btn" href="/free-audit/' + (site ? '?site=' + encodeURIComponent(site) : '') + '" data-track="audit_widget_fallback">Get the free audit instead</a>';
+    out.innerHTML = '<p class="aw-verdict">' + msg + '</p><a class="btn" href="/free-audit/' + (site ? '?site=' + encodeURIComponent(site) : '') + '" data-track="audit_widget_fallback">Book a free consultation instead</a>';
     out.hidden = false;
   }
 

@@ -48,7 +48,7 @@
         '<li><a href="/portfolio/" class="' + cls('/portfolio') + '">Portfolio</a></li>' +
         '<li><a href="/about/" class="' + cls('/about') + '">About</a></li>' +
         '<li><a href="/contact/" class="' + cls('/contact') + '">Contact</a></li>' +
-        '<li><a href="/free-audit/" class="nav-cta">Free Audit</a></li>' +
+        '<li><a href="/free-audit/" class="nav-cta">Free consultation</a></li>' +
       '</ul>' +
       '<button class="nav-hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>' +
     '</nav>' +
@@ -59,7 +59,7 @@
       '<a href="/portfolio/">Portfolio</a>' +
       '<a href="/about/">About</a>' +
       '<a href="/contact/">Contact</a>' +
-      '<a href="/free-audit/" class="mobile-cta">Free Audit</a>' +
+      '<a href="/free-audit/" class="mobile-cta">Book a free consultation</a>' +
     '</div>';
   document.body.insertAdjacentHTML('afterbegin', navHTML);
 
@@ -92,7 +92,7 @@
         svc.map(function (s) { return '<li><a href="' + s[0] + '">' + s[1] + '</a></li>'; }).join('') +
       '</ul></div>' +
       '<div class="footer-col"><h4>Company</h4><ul>' +
-        '<li><a href="/about/">About</a></li><li><a href="/portfolio/">Portfolio</a></li><li><a href="/contact/">Contact</a></li><li><a href="/free-audit/">Free Website Audit</a></li>' +
+        '<li><a href="/about/">About</a></li><li><a href="/portfolio/">Portfolio</a></li><li><a href="/contact/">Contact</a></li><li><a href="/free-audit/">Book a free consultation</a></li>' +
       '</ul></div>' +
     '</div>' +
     '<div class="footer-bottom"><p>&copy; ' + yr + ' Conner Marketing Solutions. All rights reserved.</p>' +
