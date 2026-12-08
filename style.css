@@ -344,3 +344,4 @@ footer { background: var(--brand-deep); color: var(--white); padding: 4.5rem 4re
 .md-map .labels text { font-size: 11px; font-weight: 700; fill: #33405a; stroke: #f3efe4; stroke-width: 3px; paint-order: stroke; }
 .md-note { margin-top: 1rem; font-size: 0.85rem; max-width: 70ch; }
 @media (max-width: 800px) { .mapdemo { grid-template-columns: 1fr; } .md-side { border-right: 0; border-bottom: 1px solid var(--line); } }
+.mapdemo-frame img { aspect-ratio: auto; object-fit: contain; }
