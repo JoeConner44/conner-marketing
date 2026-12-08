@@ -3,7 +3,7 @@
   var PHONE = '(770) 778-9877', PHONE_HREF = 'tel:7707789877';
   var EMAIL = 'info@connermarketing.com';
   var ADDRESS = '52 Charlotte Circle<br>Statham, GA 30666';
-  var HOURS = 'Mon to Fri, 8am to 5pm'; // TODO: confirm hours
+  var HOURS = 'Mon to Fri, 8am to 5pm';
   var GTM_ID = 'GTM-NTKLRBHL';
 
   var p = window.location.pathname.replace(/\/$/, '');
