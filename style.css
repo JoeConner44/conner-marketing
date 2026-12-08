@@ -322,26 +322,3 @@ footer { background: var(--brand-deep); color: var(--white); padding: 4.5rem 4re
 .results span { color: var(--on-dark); font-size: 0.95rem; display: block; }
 @media (max-width: 1024px) { .results { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 600px) { .results { grid-template-columns: 1fr; } }
-
-/* EXAMPLE MAP */
-.mapdemo-frame { margin-top: 2.5rem; }
-.mapdemo-frame { border-color: var(--line); box-shadow: 0 18px 44px rgba(1,24,58,0.14); }
-.mapdemo { display: grid; grid-template-columns: 300px 1fr; background: var(--white); }
-.md-side { padding: 1.5rem; border-right: 1px solid var(--line); }
-.md-side h3 { font-family: 'DM Sans', sans-serif; font-size: 1.15rem; font-weight: 700; margin: 0.75rem 0 1.25rem; }
-.md-badge { display: inline-block; background: var(--accent); color: var(--brand-deep); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.25rem 0.6rem; border-radius: 6px; }
-.md-legend { list-style: none; display: grid; gap: 1rem; }
-.md-legend label { display: grid; grid-template-columns: auto auto 1fr; gap: 0.6rem; align-items: start; margin: 0; font-weight: 400; font-size: 0.85rem; cursor: pointer; text-transform: none; letter-spacing: 0; color: var(--body); }
-.md-legend input { width: 1rem; height: 1rem; margin-top: 0.2rem; padding: 0; }
-.md-legend strong { display: block; color: var(--ink); font-size: 0.95rem; }
-.dot { width: 14px; height: 14px; border-radius: 50%; margin-top: 0.25rem; display: block; }
-.dot.green, .d.green { background: #1a8f4d; fill: #1a8f4d; } .dot.yellow, .d.yellow { background: #e0a100; fill: #e0a100; }
-.dot.red, .d.red { background: #c9372c; fill: #c9372c; } .dot.grey, .d.grey { background: #8a94a6; fill: #8a94a6; }
-.md-map { background: #dbe7f1; padding: 1rem; }
-.md-map svg { width: 100%; height: auto; display: block; max-height: 560px; margin: 0 auto; }
-.md-map .land { fill: #f3efe4; stroke: #b9b19b; stroke-width: 1.5; }
-.md-map .d { stroke: #fff; stroke-width: 1.2; opacity: 0.92; }
-.md-map .labels text { font-size: 11px; font-weight: 700; fill: #33405a; stroke: #f3efe4; stroke-width: 3px; paint-order: stroke; }
-.md-note { margin-top: 1rem; font-size: 0.85rem; max-width: 70ch; }
-@media (max-width: 800px) { .mapdemo { grid-template-columns: 1fr; } .md-side { border-right: 0; border-bottom: 1px solid var(--line); } }
-.mapdemo-frame img { aspect-ratio: auto; object-fit: contain; }
