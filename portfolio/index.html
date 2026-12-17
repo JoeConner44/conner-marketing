@@ -20,9 +20,33 @@
 <link rel="preload" href="/fonts/dm-sans-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/playfair-display-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://connermarketing.com/"}, {"@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://connermarketing.com/portfolio/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://connermarketing.com/"},{"@type":"ListItem","position":2,"name":"Portfolio","item":"https://connermarketing.com/portfolio/"}]}</script>
 </head>
 <body>
+<!-- build:nav -->
+<a class="skip" href="#main">Skip to content</a>
+<nav class="site-nav" aria-label="Main">
+<a href="/" class="logo"><img src="/cms-logo-84.png" srcset="/cms-logo-84.png 1x, /cms-logo-168.png 2x" width="42" height="42" alt="CMS logo"><span class="logo-text">Conner Marketing Solutions</span></a>
+<ul>
+<li><a href="/">Home</a></li>
+<li class="has-dropdown"><a href="/services/" aria-haspopup="true" aria-expanded="false" id="svc-link">Services</a><div class="dropdown"><div class="dropdown-inner"><a href="/services/web-design/">Website Design &amp; Development</a><a href="/services/social-media/">Social Media</a><a href="/services/digital-advertising/">Ad Management</a><a href="/services/sales-software/">Custom Sales Software</a></div></div></li>
+<li><a href="/portfolio/">Portfolio</a></li>
+<li><a href="/about/">About</a></li>
+<li><a href="/contact/">Contact</a></li>
+<li><a href="/free-audit/" class="nav-cta">Free consultation</a></li>
+</ul>
+<button class="nav-hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+<a href="/">Home</a>
+<a href="/services/">Services</a>
+<div class="mobile-sub"><a href="/services/web-design/">Website Design &amp; Development</a><a href="/services/social-media/">Social Media</a><a href="/services/digital-advertising/">Ad Management</a><a href="/services/sales-software/">Custom Sales Software</a></div>
+<a href="/portfolio/">Portfolio</a>
+<a href="/about/">About</a>
+<a href="/contact/">Contact</a>
+<a href="/free-audit/" class="mobile-cta">Book a free consultation</a>
+</div>
+<!-- /build:nav -->
 <main id="main">
 <div class="page-hero on-dark glow">
 <h1>Our work</h1>
@@ -35,6 +59,7 @@
 <div class="work-meta"><div><h3>Atha Rental</h3><p class="work-sub">Monroe, Georgia. Dumpsters, portable toilets and heavy equipment. Family owned since 2003.</p><p>Atha's old website sat on page 3 of Google. We built a new 19-page site to do two things: rank and get the phone to ring. It's now on page 1 for the rental searches they care about most, and the calls are coming in.</p></div>
 <a href="https://atharental.com/" target="_blank" rel="noopener">Visit site<span class="sr-only"> (opens in a new tab)</span> &#8599;</a></div>
 </article>
+<!-- TODO(joe): State Mechanical and Built to Work have no measurable result listed (rankings, calls, time saved). Add one to each if you have it. -->
 <article class="work">
 <div class="frame"><div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>statemechanicalga.com</span></div><img src="/images/state-mechanical-1440.webp" srcset="/images/state-mechanical-720.webp 720w, /images/state-mechanical-1440.webp 1440w" sizes="(min-width:1024px) 1100px, 100vw" width="1440" height="663" alt="State Mechanical Heating &amp; Air website" loading="lazy" decoding="async"></div>
 <div class="work-meta"><div><h3>State Mechanical Heating &amp; Air</h3><p class="work-sub">Walton County HVAC company.</p><p>We built State Mechanical a new website and set up their Google Business Profile, so they show up in Google Search and Maps when someone nearby needs heating or air work.</p></div>
@@ -54,6 +79,21 @@
 <p class="lead">Book a free consultation. We'll meet, look at what you have now, and talk through what you need.</p>
 <div class="btn-group"><a href="/free-audit/" class="btn" >Book a consultation</a></div>
 </div></section></main>
+<!-- build:footer -->
+<footer><div class="footer-grid">
+<div class="footer-brand"><div class="footer-logo">Conner Marketing Solutions</div>
+<p>Websites, social media, ad management and custom sales software for Georgia businesses.</p>
+<address>52 Charlotte Circle<br>Statham, GA 30666<br><a href="tel:7707789877">(770) 778-9877</a><br><a href="mailto:info@connermarketing.com">info@connermarketing.com</a><br>Mon to Fri, 8am to 5pm</address></div>
+<div class="footer-col"><h4>Services</h4><ul>
+<li><a href="/services/web-design/">Website Design &amp; Development</a></li><li><a href="/services/social-media/">Social Media</a></li><li><a href="/services/digital-advertising/">Ad Management</a></li><li><a href="/services/sales-software/">Custom Sales Software</a></li>
+</ul></div>
+<div class="footer-col"><h4>Company</h4><ul>
+<li><a href="/about/">About</a></li><li><a href="/portfolio/">Portfolio</a></li><li><a href="/contact/">Contact</a></li><li><a href="/free-audit/">Book a free consultation</a></li>
+</ul></div>
+</div>
+<div class="footer-bottom"><p id="footer-copy">&copy; 2026 Conner Marketing Solutions. All rights reserved.</p>
+<div class="footer-links"><a href="/terms/">Terms &amp; Conditions</a><a href="/privacy/">Privacy Policy</a><a href="/services/web-design/">Designed &amp; built by CMS</a></div></div></footer>
+<!-- /build:footer -->
 <script src="/nav.js"></script>
 </body>
 </html>

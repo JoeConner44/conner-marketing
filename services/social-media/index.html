@@ -20,10 +20,34 @@
 <link rel="preload" href="/fonts/dm-sans-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/playfair-display-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Social Media", "serviceType": "Social Media", "description": "Social media management for Georgia businesses: strategy, content, community management and reporting.", "provider": {"@type": "ProfessionalService", "name": "Conner Marketing Solutions", "url": "https://connermarketing.com/", "telephone": "+1-770-778-9877"}, "areaServed": {"@type": "State", "name": "Georgia"}, "url": "https://connermarketing.com/services/social-media/"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://connermarketing.com/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://connermarketing.com/services/"}, {"@type": "ListItem", "position": 3, "name": "Social Media", "item": "https://connermarketing.com/services/social-media/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://connermarketing.com/#business","name":"Conner Marketing Solutions","url":"https://connermarketing.com/","image":"https://connermarketing.com/images/og-image.png","logo":"https://connermarketing.com/cms-logo-168.png","telephone":"+1-770-778-9877","email":"joe@connermarketing.com","priceRange":"$$","address":{"@type":"PostalAddress","streetAddress":"52 Charlotte Circle","addressLocality":"Statham","addressRegion":"GA","postalCode":"30666","addressCountry":"US"},"areaServed":{"@type":"State","name":"Georgia"}},{"@type":"Service","name":"Social Media","serviceType":"Social Media","description":"Social media management for Georgia businesses: strategy, content, community management and reporting.","provider":{"@id":"https://connermarketing.com/#business"},"areaServed":{"@type":"State","name":"Georgia"},"url":"https://connermarketing.com/services/social-media/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://connermarketing.com/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://connermarketing.com/services/"},{"@type":"ListItem","position":3,"name":"Social Media","item":"https://connermarketing.com/services/social-media/"}]}</script>
 </head>
 <body>
+<!-- build:nav -->
+<a class="skip" href="#main">Skip to content</a>
+<nav class="site-nav" aria-label="Main">
+<a href="/" class="logo"><img src="/cms-logo-84.png" srcset="/cms-logo-84.png 1x, /cms-logo-168.png 2x" width="42" height="42" alt="CMS logo"><span class="logo-text">Conner Marketing Solutions</span></a>
+<ul>
+<li><a href="/">Home</a></li>
+<li class="has-dropdown"><a href="/services/" aria-haspopup="true" aria-expanded="false" id="svc-link">Services</a><div class="dropdown"><div class="dropdown-inner"><a href="/services/web-design/">Website Design &amp; Development</a><a href="/services/social-media/">Social Media</a><a href="/services/digital-advertising/">Ad Management</a><a href="/services/sales-software/">Custom Sales Software</a></div></div></li>
+<li><a href="/portfolio/">Portfolio</a></li>
+<li><a href="/about/">About</a></li>
+<li><a href="/contact/">Contact</a></li>
+<li><a href="/free-audit/" class="nav-cta">Free consultation</a></li>
+</ul>
+<button class="nav-hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+<a href="/">Home</a>
+<a href="/services/">Services</a>
+<div class="mobile-sub"><a href="/services/web-design/">Website Design &amp; Development</a><a href="/services/social-media/">Social Media</a><a href="/services/digital-advertising/">Ad Management</a><a href="/services/sales-software/">Custom Sales Software</a></div>
+<a href="/portfolio/">Portfolio</a>
+<a href="/about/">About</a>
+<a href="/contact/">Contact</a>
+<a href="/free-audit/" class="mobile-cta">Book a free consultation</a>
+</div>
+<!-- /build:nav -->
 <main id="main">
 <div class="page-hero on-dark glow">
 <span class="eyebrow">Social Media</span>
@@ -39,11 +63,40 @@
 <h2>How it works</h2>
 <ol class="steps four light"><li class="step"><div class="badge">1</div><h3>Brand audit</h3><p>We review your pages and what your competitors post.</p></li><li class="step"><div class="badge">2</div><h3>Strategy and calendar</h3><p>A posting plan you approve each month.</p></li><li class="step"><div class="badge">3</div><h3>Content creation</h3><p>We write and design the posts, then schedule them.</p></li><li class="step"><div class="badge">4</div><h3>Manage and improve</h3><p>We reply to comments and messages. Each month we report on reach, messages and leads, and change the plan based on those numbers.</p></li></ol>
 </div></section>
+<section class="s-white"><div class="wrap">
+<h2>Who it's for</h2>
+<div class="prose">
+<p>Most owners we talk to know they should be posting and do not have the time. The page goes quiet for three months, and a customer who looks you up wonders whether you are still in business.</p>
+<p>We take that job over. For a contractor, an HVAC company or a rental yard, that usually means finished jobs, the crew at work, seasonal reminders and an offer now and then. We write it in your voice, and you approve the calendar before anything goes out.</p>
+<p>The best raw material is your own work. A few phone photos from real jobs each month do more than any stock image. Send them to us and we handle the writing, the design and the scheduling.</p>
+<p>Social posts work best when they send people to a site that is ready for them. See the <a href="/portfolio/">websites and software we have built for Georgia businesses</a>.</p>
+</div>
+</div></section>
+<section class="s-tint"><div class="wrap">
+<h2>Common questions</h2>
+<!-- TODO(joe): add answers for monthly price and how many posts per week are included. -->
+<ul class="two-col"><li><h3>Which platforms do you post on?</h3><p>Facebook and Instagram. We start with the ones your customers use and skip the rest.</p></li><li><h3>Do I see posts before they go live?</h3><p>Yes. You get a posting plan each month and approve it before we schedule anything.</p></li><li><h3>Who answers comments and messages?</h3><p>We do. Replies go out so a lead does not sit unanswered.</p></li><li><h3>How do I know it is working?</h3><p>You get a short report each month on reach, messages and leads. We change the plan for the following month based on those numbers.</p></li><li><h3>Do you run paid social too?</h3><p>Yes, boosted posts and Meta campaigns when they make sense for your budget. For larger campaigns, see <a href="/services/digital-advertising/">Google and Meta ad management</a>.</p></li><li><h3>Will it sound like my business?</h3><p>That is what the first step is for. We review your pages and how you talk to customers, then write to match.</p></li></ul>
+</div></section>
 <section class="s-deep on-dark glow cta-band"><div class="wrap">
 <h2>Ready when you are</h2>
 <p class="lead">Free consultation. No pressure and no contract to sign.</p>
 <div class="btn-group"><a href="/free-audit/" class="btn" >Book a free consultation</a><a href="tel:7707789877" class="btn-text">Or call (770) 778-9877</a></div>
 </div></section></main>
+<!-- build:footer -->
+<footer><div class="footer-grid">
+<div class="footer-brand"><div class="footer-logo">Conner Marketing Solutions</div>
+<p>Websites, social media, ad management and custom sales software for Georgia businesses.</p>
+<address>52 Charlotte Circle<br>Statham, GA 30666<br><a href="tel:7707789877">(770) 778-9877</a><br><a href="mailto:info@connermarketing.com">info@connermarketing.com</a><br>Mon to Fri, 8am to 5pm</address></div>
+<div class="footer-col"><h4>Services</h4><ul>
+<li><a href="/services/web-design/">Website Design &amp; Development</a></li><li><a href="/services/social-media/">Social Media</a></li><li><a href="/services/digital-advertising/">Ad Management</a></li><li><a href="/services/sales-software/">Custom Sales Software</a></li>
+</ul></div>
+<div class="footer-col"><h4>Company</h4><ul>
+<li><a href="/about/">About</a></li><li><a href="/portfolio/">Portfolio</a></li><li><a href="/contact/">Contact</a></li><li><a href="/free-audit/">Book a free consultation</a></li>
+</ul></div>
+</div>
+<div class="footer-bottom"><p id="footer-copy">&copy; 2026 Conner Marketing Solutions. All rights reserved.</p>
+<div class="footer-links"><a href="/terms/">Terms &amp; Conditions</a><a href="/privacy/">Privacy Policy</a><a href="/services/web-design/">Designed &amp; built by CMS</a></div></div></footer>
+<!-- /build:footer -->
 <script src="/nav.js"></script>
 </body>
 </html>

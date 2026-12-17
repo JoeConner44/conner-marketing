@@ -20,9 +20,33 @@
 <link rel="preload" href="/fonts/dm-sans-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/playfair-display-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://connermarketing.com/"}, {"@type": "ListItem", "position": 2, "name": "Book a Free Consultation", "item": "https://connermarketing.com/free-audit/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://connermarketing.com/"},{"@type":"ListItem","position":2,"name":"Book a Free Consultation","item":"https://connermarketing.com/free-audit/"}]}</script>
 </head>
 <body>
+<!-- build:nav -->
+<a class="skip" href="#main">Skip to content</a>
+<nav class="site-nav" aria-label="Main">
+<a href="/" class="logo"><img src="/cms-logo-84.png" srcset="/cms-logo-84.png 1x, /cms-logo-168.png 2x" width="42" height="42" alt="CMS logo"><span class="logo-text">Conner Marketing Solutions</span></a>
+<ul>
+<li><a href="/">Home</a></li>
+<li class="has-dropdown"><a href="/services/" aria-haspopup="true" aria-expanded="false" id="svc-link">Services</a><div class="dropdown"><div class="dropdown-inner"><a href="/services/web-design/">Website Design &amp; Development</a><a href="/services/social-media/">Social Media</a><a href="/services/digital-advertising/">Ad Management</a><a href="/services/sales-software/">Custom Sales Software</a></div></div></li>
+<li><a href="/portfolio/">Portfolio</a></li>
+<li><a href="/about/">About</a></li>
+<li><a href="/contact/">Contact</a></li>
+<li><a href="/free-audit/" class="nav-cta">Free consultation</a></li>
+</ul>
+<button class="nav-hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+<a href="/">Home</a>
+<a href="/services/">Services</a>
+<div class="mobile-sub"><a href="/services/web-design/">Website Design &amp; Development</a><a href="/services/social-media/">Social Media</a><a href="/services/digital-advertising/">Ad Management</a><a href="/services/sales-software/">Custom Sales Software</a></div>
+<a href="/portfolio/">Portfolio</a>
+<a href="/about/">About</a>
+<a href="/contact/">Contact</a>
+<a href="/free-audit/" class="mobile-cta">Book a free consultation</a>
+</div>
+<!-- /build:nav -->
 <main id="main">
 <div class="hero on-dark glow" style="min-height:0">
 <div>
@@ -38,7 +62,39 @@
 <p class="form-msg" role="status"></p>
 <p style="font-size:.85rem;margin-top:1rem;">Free. No obligation. We never share your information.</p>
 </form>
-</div></main>
+</div><section class="s-white"><div class="wrap">
+<h2>What happens after you send the form</h2>
+<!-- TODO(joe): confirm how the consultation is held (in person, phone or video), how long it runs, and how fast you respond, then add it to step 2. -->
+<ol class="steps light">
+<li class="step"><div class="badge">1</div><h3>You send three things</h3><p>Your name, your phone number and your website address. If you do not have a website yet, leave that field blank. If you ran the speed check on our home page, the address is already filled in.</p></li>
+<li class="step"><div class="badge">2</div><h3>We set a time</h3><p>We contact you at the number you gave us to schedule the consultation. Before we meet, we look at your site and how you show up on Google.</p></li>
+<li class="step"><div class="badge">3</div><h3>We go through it together</h3><p>We show you what we found, ask about your business, and talk through what you need.</p></li>
+</ol>
+</div></section>
+<section class="s-tint"><div class="wrap">
+<h2>What you leave with</h2>
+<div class="prose">
+<p>A short list of fixes, in the order we would do them. It comes from a speed and mobile check of your site, a look at where you rank on Google, and a comparison with the competitors who show up above you.</p>
+<p>The list is yours whether or not you hire us. If your site is fine and the problem is somewhere else, we will tell you that.</p>
+<p>The consultation is free and there is no obligation. We use your details to respond to you, and we do not sell or share them. Our <a href="/privacy/">privacy policy</a> has the specifics. If you would rather talk now, call <a href="tel:7707789877">(770) 778-9877</a>.</p>
+</div>
+</div></section>
+</main>
+<!-- build:footer -->
+<footer><div class="footer-grid">
+<div class="footer-brand"><div class="footer-logo">Conner Marketing Solutions</div>
+<p>Websites, social media, ad management and custom sales software for Georgia businesses.</p>
+<address>52 Charlotte Circle<br>Statham, GA 30666<br><a href="tel:7707789877">(770) 778-9877</a><br><a href="mailto:info@connermarketing.com">info@connermarketing.com</a><br>Mon to Fri, 8am to 5pm</address></div>
+<div class="footer-col"><h4>Services</h4><ul>
+<li><a href="/services/web-design/">Website Design &amp; Development</a></li><li><a href="/services/social-media/">Social Media</a></li><li><a href="/services/digital-advertising/">Ad Management</a></li><li><a href="/services/sales-software/">Custom Sales Software</a></li>
+</ul></div>
+<div class="footer-col"><h4>Company</h4><ul>
+<li><a href="/about/">About</a></li><li><a href="/portfolio/">Portfolio</a></li><li><a href="/contact/">Contact</a></li><li><a href="/free-audit/">Book a free consultation</a></li>
+</ul></div>
+</div>
+<div class="footer-bottom"><p id="footer-copy">&copy; 2026 Conner Marketing Solutions. All rights reserved.</p>
+<div class="footer-links"><a href="/terms/">Terms &amp; Conditions</a><a href="/privacy/">Privacy Policy</a><a href="/services/web-design/">Designed &amp; built by CMS</a></div></div></footer>
+<!-- /build:footer -->
 <script src="/forms.js"></script>
 <script src="/nav.js"></script>
 </body>

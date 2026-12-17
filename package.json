@@ -1,0 +1,12 @@
+{
+  "name": "conner-marketing",
+  "private": true,
+  "description": "connermarketing.com static site. Edit sources in src/, then run npm run build.",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node build.mjs --check"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  }
+}
