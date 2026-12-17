@@ -1,14 +1,38 @@
 # Conner Marketing Solutions
 
-> Conner Marketing Solutions is a small team in Statham, Georgia that designs, builds and hosts websites for local and growing Georgia businesses, from contractors and rental companies to tech startups, then does the local SEO that gets them found. It also builds custom sales software and manages digital ads and social media. Phone: (770) 778-9877. Address: 52 Charlotte Circle, Statham, GA 30666.
+> Conner Marketing Solutions is a small team in Statham, Georgia that designs, builds and hosts websites for local and growing businesses nationwide, from contractors and rental companies to tech startups, then does the local SEO that gets them found. It also builds custom sales software and manages digital ads and social media. Phone: (770) 778-9877. Address: 52 Charlotte Circle, Statham, GA 30666.
 
 ## Services
 
-- [Services overview](https://connermarketing.com/services/): The four services for Georgia businesses and how to pick one or use them together.
+- [Services overview](https://connermarketing.com/services/): The four services and how to pick one or use them together.
 - [Website design and development](https://connermarketing.com/services/web-design/): Custom, hand-coded websites built to bring in calls, live in two to four weeks. Hosting, support and local SEO are included.
 - [Custom sales software](https://connermarketing.com/services/sales-software/): Tools built around how a team sells, such as a HubSpot customer map, data dashboards and database management, hosted and supported by CMS.
 - [Ad management](https://connermarketing.com/services/digital-advertising/): Google Search and Meta ad campaigns with conversion tracking, managed month to month.
 - [Social media](https://connermarketing.com/services/social-media/): Planning, writing and posting for Facebook and Instagram, with community management and a monthly report.
+
+## Industries
+
+- [HVAC marketing](https://connermarketing.com/hvac-marketing/): Websites, Google Business Profile, local SEO, Google Ads and social media for heating and air companies in any market.
+- [Contractor marketing](https://connermarketing.com/contractor-marketing/): Getting found, getting the call and following up, for paving, HVAC, rental and general contractors.
+- [Websites for contractors](https://connermarketing.com/websites-for-contractors/): Custom-coded contractor websites with click-to-call, service-area pages and a quote request form.
+- [PPC for contractors](https://connermarketing.com/ppc-for-contractors/): Google Ads and Meta ads management for contractors and roofers, with service-area targeting and call tracking.
+- [PPC for HVAC](https://connermarketing.com/hvac-ppc/): Google Ads for heating and air companies: emergency repair, replacement and maintenance campaigns with seasonal budgets.
+- [Plumber marketing](https://connermarketing.com/plumber-marketing/): Websites, Google Business Profile, local SEO and ads for plumbing companies. Describes the approach; no plumbing client is listed.
+- [Pest control marketing](https://connermarketing.com/pest-control-marketing/): Websites, local SEO and PPC for pest control operators, aimed at recurring plans. Describes the approach; no pest control client is listed.
+- [Home builder marketing](https://connermarketing.com/home-builder-marketing/): Websites, search, ads and lead follow-up software for home builders. Describes the approach; no home builder client is listed.
+
+## Service areas
+
+- [PPC management Atlanta](https://connermarketing.com/ppc-management-atlanta/): Google Ads and Meta ads management for metro Atlanta businesses, with conversion tracking and monthly optimization.
+- [Web design Alpharetta](https://connermarketing.com/web-design-alpharetta/): Custom-coded websites for Alpharetta and north Fulton businesses, built and hosted remotely from Statham, Georgia.
+- [Web design Atlanta](https://connermarketing.com/web-design-atlanta/): Custom-coded website design for Atlanta businesses, with a guide to comparing Atlanta web designers.
+- [Web design Richmond VA](https://connermarketing.com/web-design-richmond-va/): Remote web design for Richmond, Virginia businesses on a four-week schedule.
+- [Web design Orlando](https://connermarketing.com/web-design-orlando/): Rebuilding Orlando business sites from page builders into custom code.
+- [Web design Austin](https://connermarketing.com/web-design-austin/): Hand-coded websites and custom software for Austin startups and service businesses.
+- [Web design Cincinnati](https://connermarketing.com/web-design-cincinnati/): Web design and local SEO for Cincinnati businesses that work in both Ohio and Northern Kentucky.
+- [Web design Columbus, Ohio](https://connermarketing.com/web-design-columbus-ohio/): Website design for Columbus, Ohio businesses, with advice on rebuild versus refresh.
+- [PPC management Tampa](https://connermarketing.com/ppc-agency-tampa/): Remote Google Ads and Meta ads management for Tampa Bay businesses.
+- [Digital marketing Indianapolis](https://connermarketing.com/digital-marketing-indianapolis/): Websites, local SEO, ads, social media and custom software for Indianapolis businesses.
 
 ## Portfolio
 

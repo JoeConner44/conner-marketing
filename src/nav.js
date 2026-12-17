@@ -22,6 +22,7 @@
 
   // Mark the current section in the desktop nav.
   document.querySelectorAll('nav.site-nav > ul > li > a:not(.nav-cta)').forEach(function (l) {
+    if (!l.hasAttribute('href')) return;
     var slug = l.getAttribute('href').replace(/\/$/, '');
     if (slug === '' ? (p === '' || p === '/index.html') : p.indexOf(slug) === 0) l.classList.add('active');
   });
@@ -37,13 +38,18 @@
     l.addEventListener('click', function () { mm.classList.remove('open'); hb.classList.remove('open'); hb.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; });
   });
 
-  var dlink = document.getElementById('svc-link'), dli = dlink.parentNode;
-  function setExp(v) { dlink.setAttribute('aria-expanded', v); }
-  dli.addEventListener('mouseenter', function () { setExp('true'); });
-  dli.addEventListener('mouseleave', function () { setExp('false'); });
-  dli.addEventListener('focusin', function () { setExp('true'); });
-  dli.addEventListener('focusout', function (e) { if (!dli.contains(e.relatedTarget)) setExp('false'); });
-  dli.addEventListener('keydown', function (e) { if (e.key === 'Escape') { setExp('false'); dlink.focus(); dli.querySelector('.dropdown').style.display = 'none'; setTimeout(function () { dli.querySelector('.dropdown').style.display = ''; }, 300); } });
+  // Dropdowns: keep aria-expanded in step with hover and focus, close on Escape,
+  // and mark the parent item when the current page is one of its links.
+  document.querySelectorAll('nav.site-nav .has-dropdown').forEach(function (dli) {
+    var dlink = dli.querySelector('a'), dd = dli.querySelector('.dropdown');
+    function setExp(v) { dlink.setAttribute('aria-expanded', v); }
+    dli.addEventListener('mouseenter', function () { setExp('true'); });
+    dli.addEventListener('mouseleave', function () { setExp('false'); });
+    dli.addEventListener('focusin', function () { setExp('true'); });
+    dli.addEventListener('focusout', function (e) { if (!dli.contains(e.relatedTarget)) setExp('false'); });
+    dli.addEventListener('keydown', function (e) { if (e.key === 'Escape') { setExp('false'); dlink.focus(); dd.style.display = 'none'; setTimeout(function () { dd.style.display = ''; }, 300); } });
+    dd.querySelectorAll('a').forEach(function (l) { if (l.getAttribute('href').replace(/\/$/, '') === p) dlink.classList.add('active'); });
+  });
 
   // Keep the copyright year current (the static markup carries the build year).
   var copy = document.getElementById('footer-copy');
