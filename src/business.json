@@ -10,7 +10,6 @@
   "priceRange": "$$",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "52 Charlotte Circle",
     "addressLocality": "Statham",
     "addressRegion": "GA",
     "postalCode": "30666",
