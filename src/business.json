@@ -16,5 +16,8 @@
     "postalCode": "30666",
     "addressCountry": "US"
   },
-  "areaServed": {"@type": "State", "name": "Georgia"}
+  "areaServed": {
+    "@type": "Country",
+    "name": "United States"
+  }
 }
