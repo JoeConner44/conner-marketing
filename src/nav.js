@@ -1,16 +1,10 @@
 (function () {
-  // Business details used in the footer. Edit here.
-  var PHONE = '(770) 778-9877', PHONE_HREF = 'tel:7707789877';
-  var EMAIL = 'info@connermarketing.com';
-  var ADDRESS = '52 Charlotte Circle<br>Statham, GA 30666';
-  var HOURS = 'Mon to Fri, 8am to 5pm'; // TODO: confirm hours
+  // The nav and footer markup live in src/partials/ and are written into every
+  // page by the build, so the links exist without JavaScript. This file adds behavior.
   var GTM_ID = 'GTM-NTKLRBHL';
 
   var p = window.location.pathname.replace(/\/$/, '');
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function active(slug) { return slug === '' ? (p === '' || p === '/index.html') : p.indexOf(slug) === 0; }
-  function cls(slug) { return active(slug) ? 'active' : ''; }
-  var inSvc = p.indexOf('/services') === 0;
 
   // Analytics (GTM). Inert until a real container ID is set above.
   window.dataLayer = window.dataLayer || [];
@@ -26,42 +20,11 @@
   });
   window.cmsTrack = function (name, data) { window.dataLayer.push(Object.assign({ event: name }, data || {})); };
 
-  var svc = [
-    ['/services/web-design/', 'Website Design &amp; Development'],
-    ['/services/social-media/', 'Social Media'],
-    ['/services/digital-advertising/', 'Ad Management'],
-    ['/services/sales-software/', 'Custom Sales Software']
-  ];
-  var dd = svc.map(function (s) { return '<a href="' + s[0] + '">' + s[1] + '</a>'; }).join('');
-
-  var navHTML =
-    '<a class="skip" href="#main">Skip to content</a>' +
-    '<nav class="site-nav" aria-label="Main">' +
-      '<a href="/" class="logo">' +
-        '<img src="/cms-logo-84.png" srcset="/cms-logo-84.png 1x, /cms-logo-168.png 2x" width="42" height="42" alt="CMS logo">' +
-        '<span class="logo-text">Conner Marketing Solutions</span>' +
-      '</a>' +
-      '<ul>' +
-        '<li><a href="/" class="' + cls('') + '">Home</a></li>' +
-        '<li class="has-dropdown"><a href="/services/" class="' + (inSvc ? 'active' : '') + '" aria-haspopup="true" aria-expanded="false" id="svc-link">Services</a>' +
-          '<div class="dropdown"><div class="dropdown-inner">' + dd + '</div></div></li>' +
-        '<li><a href="/portfolio/" class="' + cls('/portfolio') + '">Portfolio</a></li>' +
-        '<li><a href="/about/" class="' + cls('/about') + '">About</a></li>' +
-        '<li><a href="/contact/" class="' + cls('/contact') + '">Contact</a></li>' +
-        '<li><a href="/free-audit/" class="nav-cta">Free consultation</a></li>' +
-      '</ul>' +
-      '<button class="nav-hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>' +
-    '</nav>' +
-    '<div class="mobile-menu" id="mobile-menu">' +
-      '<a href="/">Home</a>' +
-      '<a href="/services/">Services</a>' +
-      '<div class="mobile-sub">' + dd + '</div>' +
-      '<a href="/portfolio/">Portfolio</a>' +
-      '<a href="/about/">About</a>' +
-      '<a href="/contact/">Contact</a>' +
-      '<a href="/free-audit/" class="mobile-cta">Book a free consultation</a>' +
-    '</div>';
-  document.body.insertAdjacentHTML('afterbegin', navHTML);
+  // Mark the current section in the desktop nav.
+  document.querySelectorAll('nav.site-nav > ul > li > a:not(.nav-cta)').forEach(function (l) {
+    var slug = l.getAttribute('href').replace(/\/$/, '');
+    if (slug === '' ? (p === '' || p === '/index.html') : p.indexOf(slug) === 0) l.classList.add('active');
+  });
 
   var hb = document.getElementById('hamburger'), mm = document.getElementById('mobile-menu');
   hb.addEventListener('click', function () {
@@ -82,21 +45,9 @@
   dli.addEventListener('focusout', function (e) { if (!dli.contains(e.relatedTarget)) setExp('false'); });
   dli.addEventListener('keydown', function (e) { if (e.key === 'Escape') { setExp('false'); dlink.focus(); dli.querySelector('.dropdown').style.display = 'none'; setTimeout(function () { dli.querySelector('.dropdown').style.display = ''; }, 300); } });
 
-  var yr = new Date().getFullYear();
-  document.body.insertAdjacentHTML('beforeend',
-    '<footer><div class="footer-grid">' +
-      '<div class="footer-brand"><div class="footer-logo">Conner Marketing Solutions</div>' +
-        '<p>Websites, social media, ad management and custom sales software for Georgia businesses.</p>' +
-        '<address>' + ADDRESS + '<br><a href="' + PHONE_HREF + '">' + PHONE + '</a><br><a href="mailto:' + EMAIL + '">' + EMAIL + '</a><br>' + HOURS + '</address></div>' +
-      '<div class="footer-col"><h4>Services</h4><ul>' +
-        svc.map(function (s) { return '<li><a href="' + s[0] + '">' + s[1] + '</a></li>'; }).join('') +
-      '</ul></div>' +
-      '<div class="footer-col"><h4>Company</h4><ul>' +
-        '<li><a href="/about/">About</a></li><li><a href="/portfolio/">Portfolio</a></li><li><a href="/contact/">Contact</a></li><li><a href="/free-audit/">Book a free consultation</a></li>' +
-      '</ul></div>' +
-    '</div>' +
-    '<div class="footer-bottom"><p>&copy; ' + yr + ' Conner Marketing Solutions. All rights reserved.</p>' +
-      '<div class="footer-links"><a href="/terms/">Terms &amp; Conditions</a><a href="/privacy/">Privacy Policy</a><a href="/services/web-design/">Designed &amp; built by CMS</a></div></div></footer>');
+  // Keep the copyright year current (the static markup carries the build year).
+  var copy = document.getElementById('footer-copy');
+  if (copy) copy.textContent = copy.textContent.replace(/\d{4}/, new Date().getFullYear());
 
   // Headline reveal: words mask in from below, 40ms stagger.
   if (!reduce && 'IntersectionObserver' in window) {

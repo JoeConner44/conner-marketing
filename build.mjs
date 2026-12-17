@@ -2,7 +2,9 @@
 //   npm run build   regenerate the deployed files from src/
 //   npm run check   exit 1 if the committed files are out of date
 // 1. Minifies src/{style.css,nav.js,forms.js,audit.js} to the repo root.
-// 2. Syncs the business JSON-LD node (src/business.json) into every page that uses it.
+// 2. Writes the shared nav and footer (src/partials/) into every page between the
+//    build:nav and build:footer markers, so the links exist without JavaScript.
+// 3. Syncs the business JSON-LD node (src/business.json) into every page that uses it.
 import { transform } from 'esbuild';
 import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -56,9 +58,13 @@ function syncBusiness(node) {
 }
 const ldString = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
 
+const partials = {};
+for (const name of ['nav', 'footer']) partials[name] = (await read(`src/partials/${name}.html`)).trim();
+const MARK = /<!-- build:(nav|footer) -->[\s\S]*?<!-- \/build:\1 -->/g;
+
 for (const file of await htmlFiles()) {
   const src = await read(file);
-  const out = src.replace(LD, (m, open, body, close) => open + ldString(syncBusiness(JSON.parse(body))) + close);
+  const out = src.replace(MARK, (m, name) => `<!-- build:${name} -->\n${partials[name]}\n<!-- /build:${name} -->`).replace(LD, (m, open, body, close) => open + ldString(syncBusiness(JSON.parse(body))) + close);
   await emit(file, out);
 }
 
