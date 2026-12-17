@@ -1,6 +1,6 @@
 # Conner Marketing Solutions
 
-> Conner Marketing Solutions is a small team in Statham, Georgia that designs, builds and hosts websites for local and growing businesses nationwide, from contractors and rental companies to tech startups, then does the local SEO that gets them found. It also builds custom sales software and manages digital ads and social media. Phone: (770) 778-9877. Address: 52 Charlotte Circle, Statham, GA 30666.
+> Conner Marketing Solutions is a small team in Statham, Georgia that designs, builds and hosts websites for local and growing businesses nationwide, from contractors and rental companies to tech startups, then does the local SEO that gets them found. It also builds custom sales software and manages digital ads and social media. Phone: (770) 778-9877. Location: Statham, GA 30666.
 
 ## Services
 
@@ -44,5 +44,5 @@
 
 ## Contact
 
-- [Contact](https://connermarketing.com/contact/): Quote request form, phone (770) 778-9877, and the Statham, Georgia office address.
+- [Contact](https://connermarketing.com/contact/): Quote request form, phone (770) 778-9877, and the Statham, Georgia location.
 - [About](https://connermarketing.com/about/): Who Conner Marketing Solutions is and why businesses pick them.
