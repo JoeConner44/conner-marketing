@@ -36,7 +36,7 @@
 
 ## Portfolio
 
-- [Our work](https://connermarketing.com/portfolio/): Websites for Atha Rental (Monroe, GA) and State Mechanical Heating & Air (Walton County), a HubSpot customer map, and a custom data dashboard.
+- [Our work](https://connermarketing.com/portfolio/): Websites for Atha Rental (Monroe, GA) and State Mechanical Heating & Air (Walton County) and Brown's Asphalt Maintenance (Winterville, GA), a HubSpot customer map, and a custom data dashboard.
 
 ## Free consultation
 
