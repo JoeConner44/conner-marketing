@@ -1,0 +1,22 @@
+{
+  "@type": "ProfessionalService",
+  "@id": "https://connermarketing.com/#business",
+  "name": "Conner Marketing Solutions",
+  "url": "https://connermarketing.com/",
+  "image": "https://connermarketing.com/images/og-image.png",
+  "logo": "https://connermarketing.com/cms-logo-168.png",
+  "telephone": "+1-770-778-9877",
+  "email": "joe@connermarketing.com",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Statham",
+    "addressRegion": "GA",
+    "postalCode": "30666",
+    "addressCountry": "US"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "United States"
+  }
+}
