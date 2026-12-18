@@ -32,12 +32,27 @@
     var kind = form.getAttribute('data-lead-form');
     var msg = form.querySelector('.form-msg');
     var btn = form.querySelector('button[type=submit]');
+    form.addEventListener('input', function (e) { if (e.target.removeAttribute) e.target.removeAttribute('aria-invalid'); });
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var name = val(form, 'name'), phone = val(form, 'phone');
-      if (!name || !phone) {
+      // Check every field marked required, plus the format of phone and email.
+      var bad = [], LABEL = { name: 'your name', phone: 'a phone number', email: 'an email address' };
+      Array.prototype.forEach.call(form.elements, function (el) {
+        if (!el.name) return;
+        var v = el.value.trim(), problem = '';
+        if (el.required && !v) problem = LABEL[el.name] || el.name;
+        else if (v && el.type === 'tel' && v.replace(/\D/g, '').length < 10) problem = 'a full phone number with area code';
+        else if (v && el.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) problem = 'a valid email address';
+        if (problem) { el.setAttribute('aria-invalid', 'true'); bad.push({ el: el, problem: problem }); }
+        else el.removeAttribute('aria-invalid');
+      });
+      if (bad.length) {
+        var list = bad.map(function (b) { return b.problem; });
+        var text = list.length > 1 ? list.slice(0, -1).join(', ') + ' and ' + list[list.length - 1] : list[0];
         msg.style.display = 'block'; msg.style.color = '#b42318';
-        msg.textContent = 'Please add your name and phone number.'; return;
+        msg.textContent = 'Please add ' + text + '.';
+        bad[0].el.focus(); return;
       }
       var parts = name.split(/\s+/), first = parts.shift(), last = parts.join(' ');
       var fields = { first: first, last: last, phone: phone, email: val(form, 'email') };

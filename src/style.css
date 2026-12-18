@@ -219,6 +219,9 @@ section, .band { padding: 5.5rem 4rem; }
 .form-group { margin-bottom: 1.25rem; }
 label { display: block; font-size: 0.85rem; font-weight: 600; color: var(--ink); margin-bottom: 0.4rem; }
 label .opt { font-weight: 400; color: var(--body); }
+.req { color: #b42318; font-weight: 700; }
+.form-note { font-size: 0.85rem; margin: 0 0 1rem; }
+.form-group [aria-invalid=true] { border-color: #b42318; box-shadow: 0 0 0 3px rgba(180,35,24,0.12); }
 input, textarea, select { width: 100%; padding: 0.85rem 1rem; background: var(--white); border: 1px solid #b7c4d9; border-radius: 8px; color: var(--ink); }
 input:focus, textarea:focus, select:focus { border-color: var(--brand-mid); box-shadow: 0 0 0 3px rgba(10,79,168,0.18); outline: none; }
 textarea { resize: vertical; min-height: 110px; }
